@@ -1,7 +1,8 @@
 import { isPlatformBrowser } from '@angular/common';
 import { Directive, ElementRef, Inject, Input, OnInit, PLATFORM_ID, Renderer2 } from '@angular/core';
 import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
-import { TranslateService } from '@ngx-translate/core';
+import { TranslocoService } from '@jsverse/transloco';
+import { filter } from 'rxjs';
 
 @UntilDestroy()
 @Directive({
@@ -33,9 +34,9 @@ export class MdcTooltipDirective implements OnInit {
         @Inject(PLATFORM_ID) private platformId: any,
         private el: ElementRef,
         private renderer: Renderer2,
-        private translation: TranslateService,
+        private transloco: TranslocoService,
     ) {
-        this.translation.onLangChange.pipe(untilDestroyed(this)).subscribe(() => {
+        this.transloco.events$.pipe(filter((event) => event.type === 'langChanged'), untilDestroyed(this)).subscribe(() => {
             if (this.tooltipElement) {
                 this.tooltipElement.innerText = this.tooltipString;
             }
@@ -43,7 +44,7 @@ export class MdcTooltipDirective implements OnInit {
     }
 
     private get tooltipString(): string {
-        return this.translation.instant(this.tooltipText);
+        return this.transloco.translate(this.tooltipText);
     }
 
     ngOnInit(): void {

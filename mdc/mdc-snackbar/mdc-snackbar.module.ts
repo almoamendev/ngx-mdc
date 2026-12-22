@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { MdcSnackbarsComponent } from './mdc-snackbars/mdc-snackbars.component';
 import { MdcSnackbarItemComponent } from './mdc-snackbar-item/mdc-snackbar-item.component';
 import { MdcButtonModule } from '../mdc-button/mdc-button.module';
-import { TranslatePipe } from '@ngx-translate/core';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @NgModule({
     declarations: [
@@ -12,7 +12,7 @@ import { TranslatePipe } from '@ngx-translate/core';
     ],
     imports: [
         CommonModule,
-        TranslatePipe,
+        TranslocoPipe,
         MdcButtonModule
     ],
     exports: [

@@ -1,48 +1,48 @@
 @if (input?.errors?.['required']) {
-    <div>{{ 'VALIDATION.REQUIRED' | translate: { input: (label.toString() | capitalize) } }}</div>
+    <div>{{ 'VALIDATION.REQUIRED' | transloco: { input: (label.toString() | capitalize) } }}</div>
 }
 @if (input?.errors?.['minlength']) {
-    <div>{{ 'VALIDATION.MIN_LENGTH' | translate: { input: (label.toString() | capitalize), length: $safeNavigationMigration(input.errors?.['minlength']?.requiredLength) } }}</div>
+    <div>{{ 'VALIDATION.MIN_LENGTH' | transloco: { input: (label.toString() | capitalize), length: $safeNavigationMigration(input.errors?.['minlength']?.requiredLength) } }}</div>
 }
 @if (input?.errors?.['min']) {
-    <div>{{ 'VALIDATION.MIN' | translate: { input: (label.toString() | capitalize), min: $safeNavigationMigration(input?.errors?.['min'].min) } }}</div>
+    <div>{{ 'VALIDATION.MIN' | transloco: { input: (label.toString() | capitalize), min: $safeNavigationMigration(input?.errors?.['min'].min) } }}</div>
 }
 @if (input?.errors?.['max']) {
-    <div>{{ 'VALIDATION.MAX' | translate: { input: (label.toString() | capitalize), max: $safeNavigationMigration(input?.errors?.['max'].max) } }}</div>
+    <div>{{ 'VALIDATION.MAX' | transloco: { input: (label.toString() | capitalize), max: $safeNavigationMigration(input?.errors?.['max'].max) } }}</div>
 }
 @if (input?.errors?.['email']) {
-    <div>{{ 'VALIDATION.EMAIL' | translate }}</div>
+    <div>{{ 'VALIDATION.EMAIL' | transloco }}</div>
 }
 @if (input?.errors?.['phone']) {
-    <div>{{ 'VALIDATION.PHONE' | translate }}</div>
+    <div>{{ 'VALIDATION.PHONE' | transloco }}</div>
 }
 @if (input?.errors?.['exist']) {
-    <div>{{ 'VALIDATION.EXIST' | translate: { input: (label.toString() | capitalize) } }}</div>
+    <div>{{ 'VALIDATION.EXIST' | transloco: { input: (label.toString() | capitalize) } }}</div>
 }
 @if (input?.errors?.['percent']) {
-    <div>{{ 'VALIDATION.PERCENT' | translate }}</div>
+    <div>{{ 'VALIDATION.PERCENT' | transloco }}</div>
 }
 @if (input?.errors?.['currency']) {
-    <div>{{ 'VALIDATION.CURRENCY' | translate }}</div>
+    <div>{{ 'VALIDATION.CURRENCY' | transloco }}</div>
 }
 @if (input?.errors?.['url']) {
-    <div>{{ 'VALIDATION.URL' | translate }}</div>
+    <div>{{ 'VALIDATION.URL' | transloco }}</div>
 }
 @if (input?.errors?.['password']?.incorrect) {
-    <div>{{ 'VALIDATION.INCORRECT_PASSWORD' | translate }}</div>
+    <div>{{ 'VALIDATION.INCORRECT_PASSWORD' | transloco }}</div>
 }
 @if (input?.errors?.['password']?.identical) {
-    <div>{{ 'VALIDATION.IDENTICAL_PASSWORD' | translate }}</div>
+    <div>{{ 'VALIDATION.IDENTICAL_PASSWORD' | transloco }}</div>
 }
 @if (input.errors?.['fileType']) {
-    <div>{{ 'VALIDATION.FILE_TYPE' | translate: { type: $safeNavigationMigration(input.errors?.['fileType'].type) } }}</div>
+    <div>{{ 'VALIDATION.FILE_TYPE' | transloco: { type: $safeNavigationMigration(input.errors?.['fileType'].type) } }}</div>
 }
 @if (input.errors?.['fileExtension']) {
-    <div>{{ 'VALIDATION.FILE_EXTENSION' | translate: { extension: $safeNavigationMigration(input.errors?.['fileExtension'].extension) } }}</div>
+    <div>{{ 'VALIDATION.FILE_EXTENSION' | transloco: { extension: $safeNavigationMigration(input.errors?.['fileExtension'].extension) } }}</div>
 }
 @if (input.errors?.['fileSize']) {
-    <div>{{ 'VALIDATION.FILE_SIZE' | translate: { size: $safeNavigationMigration(input.errors?.['fileSize'].size) } }}</div>
+    <div>{{ 'VALIDATION.FILE_SIZE' | transloco: { size: $safeNavigationMigration(input.errors?.['fileSize'].size) } }}</div>
 }
 @if (input.errors?.['passwordMismatch']) {
-    <div>{{ 'VALIDATION.PASSWORD_MISMATCH' | translate }}</div>
+    <div>{{ 'VALIDATION.PASSWORD_MISMATCH' | transloco }}</div>
 }

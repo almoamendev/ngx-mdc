@@ -1,8 +1,8 @@
-<div class="text">{{messageString | translate: messageArgs}}</div>
+<div class="text">{{messageString | transloco: messageArgs}}</div>
 @if (message?.closeButton?.length) {
     <div mdc-button-group>
         <button mdc-button [ngClass]="actionColor" (click)="hideMessage.emit(true)">
-            {{$safeNavigationMigration(message?.closeButton) | translate}}
+            {{$safeNavigationMigration(message?.closeButton) | transloco}}
         </button>
     </div>
 }
