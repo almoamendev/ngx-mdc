@@ -1,4 +1,4 @@
-import { Component, ElementRef, Input, AfterViewInit, ContentChild, ViewChild, AfterContentInit } from '@angular/core';
+import { Component, ElementRef, Input, AfterViewInit, ContentChild, ViewChild, AfterContentInit, ChangeDetectionStrategy } from '@angular/core';
 import { TextInputDirective } from './text-input.directive';
 import { AbstractControl, FormControl, FormControlName } from '@angular/forms';
 import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
@@ -8,6 +8,7 @@ import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
     standalone: false,
     selector: 'mdc-text-field, mdc-text-area',
     templateUrl: './mdc-text-input.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./mdc-text-input.component.scss']
 })
 export class MdcTextInputComponent implements AfterContentInit, AfterViewInit {

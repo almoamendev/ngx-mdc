@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, ContentChild, ElementRef } from '@angular/core';
+import { AfterViewInit, Component, ContentChild, ElementRef, ChangeDetectionStrategy } from '@angular/core';
 import { MdcTabItemComponent } from '../mdc-tab-item/mdc-tab-item.component';
 
 @Component({
@@ -6,6 +6,7 @@ import { MdcTabItemComponent } from '../mdc-tab-item/mdc-tab-item.component';
     selector: 'mdc-tab-page',
     templateUrl: './mdc-tab-page.component.html',
     styleUrl: './mdc-tab-page.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'tab-page'
     }

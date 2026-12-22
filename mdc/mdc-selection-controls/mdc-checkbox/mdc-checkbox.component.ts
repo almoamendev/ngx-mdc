@@ -1,4 +1,4 @@
-import { Component, ContentChild } from '@angular/core';
+import { Component, ContentChild, ChangeDetectionStrategy } from '@angular/core';
 import { MdcCheckDirective } from './mdc-check.directive';
 
 @Component({
@@ -6,6 +6,7 @@ import { MdcCheckDirective } from './mdc-check.directive';
     selector: 'mdc-checkbox',
     templateUrl: './mdc-checkbox.component.html',
     styleUrls: ['./mdc-checkbox.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-checkbox'
     }

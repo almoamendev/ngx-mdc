@@ -1,4 +1,4 @@
-import { Component, ElementRef, Input, AfterViewInit } from '@angular/core';
+import { Component, ElementRef, Input, AfterViewInit, ChangeDetectionStrategy } from '@angular/core';
 import { NavigationStart, Router } from '@angular/router';
 import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
 import { BehaviorSubject, filter } from 'rxjs';
@@ -8,6 +8,7 @@ import { BehaviorSubject, filter } from 'rxjs';
     standalone: false,
     selector: 'nav[id="mdc-nav-drawer"]',
     templateUrl: './mdc-nav-drawer.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./mdc-nav-drawer.component.scss']
 })
 export class MdcNavDrawerComponent implements AfterViewInit {

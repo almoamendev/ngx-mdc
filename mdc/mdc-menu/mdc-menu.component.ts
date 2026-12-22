@@ -1,5 +1,5 @@
 import { isPlatformBrowser } from '@angular/common';
-import { Component, ElementRef, AfterViewInit, ContentChild, Inject, PLATFORM_ID, HostListener, ContentChildren, QueryList, Input } from '@angular/core';
+import { Component, ElementRef, AfterViewInit, ContentChild, Inject, PLATFORM_ID, HostListener, ContentChildren, QueryList, Input, ChangeDetectionStrategy } from '@angular/core';
 import { fromEvent } from 'rxjs';
 import { MdcMenuButtonDirective } from './mdc-menu-button.directive';
 import { MdcMenuCloseDirective } from './mdc-menu-close.directive';
@@ -12,6 +12,7 @@ import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
     selector: 'mdc-menu',
     templateUrl: './mdc-menu.component.html',
     styleUrls: ['./mdc-menu.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-menu-container'
     }

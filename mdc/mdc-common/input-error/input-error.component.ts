@@ -1,17 +1,18 @@
-import { Component, ElementRef, Input } from '@angular/core';
+import { Component, ElementRef, Input, ChangeDetectionStrategy } from '@angular/core';
 import { AbstractControl, FormControl } from '@angular/forms';
-import { TranslateModule } from '@ngx-translate/core';
+import { TranslatePipe } from '@ngx-translate/core';
 import { CapitalizePipe } from '@pipes';
 
 @Component({
     standalone: true,
     imports: [
-        TranslateModule,
+        TranslatePipe,
         CapitalizePipe
     ],
     selector: 'mdc-input-error',
     templateUrl: './input-error.component.html',
     styleUrls: ['./input-error.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-help-block'
     }

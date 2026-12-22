@@ -1,4 +1,4 @@
-import { Component, ElementRef, Input, Output, EventEmitter } from '@angular/core';
+import { Component, ElementRef, Input, Output, EventEmitter, ChangeDetectionStrategy } from '@angular/core';
 import { SnackbarMessage } from '../snackbar-message.interface';
 
 @Component({
@@ -6,6 +6,7 @@ import { SnackbarMessage } from '../snackbar-message.interface';
     selector: 'mdc-snackbar-item',
     templateUrl: './mdc-snackbar-item.component.html',
     styleUrls: ['./mdc-snackbar-item.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-snackbar'
     }

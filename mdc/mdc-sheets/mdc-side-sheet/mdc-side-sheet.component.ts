@@ -1,11 +1,12 @@
-import { AfterContentInit, AfterViewInit, Component, ComponentRef, effect, ElementRef, EventEmitter, Input, Output, ViewChild } from '@angular/core';
+import { AfterContentInit, AfterViewInit, Component, ComponentRef, effect, ElementRef, EventEmitter, Input, Output, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MdcLayoutService } from '@ngx-mdc/mdc/mdc-layout/mdc-layout.service';
 
 @Component({
     standalone: false,
     selector: 'mdc-side-sheet',
     templateUrl: './mdc-side-sheet.component.html',
-    styleUrl: './mdc-side-sheet.component.scss'
+    styleUrl: './mdc-side-sheet.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager
 })
 export class MdcSideSheetComponent<T = any> implements AfterViewInit, AfterContentInit {
     @Input() type: 'above-content' | 'coplanar' | 'modal' = 'above-content';

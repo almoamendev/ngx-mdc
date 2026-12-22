@@ -1,4 +1,4 @@
-import { Component, ContentChild } from '@angular/core';
+import { Component, ContentChild, ChangeDetectionStrategy } from '@angular/core';
 import { MdcSwitchDirective } from './mdc-switch.directive';
 
 @Component({
@@ -6,6 +6,7 @@ import { MdcSwitchDirective } from './mdc-switch.directive';
     selector: 'mdc-switchcontrol',
     templateUrl: './mdc-switchcontrol.component.html',
     styleUrls: ['./mdc-switchcontrol.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-switch'
     }

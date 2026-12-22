@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, Input, OnInit, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, Input, OnInit, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MdcMenuComponent } from '../mdc-menu.component';
 import { AbstractControl, FormControl } from '@angular/forms';
 import { find, cloneDeep, filter } from 'lodash-es';
@@ -9,6 +9,7 @@ import { MDCSelectOption } from './mdc-select-option.interface';
     selector: 'mdc-select-menu',
     templateUrl: './mdc-select-menu.component.html',
     styleUrl: './mdc-select-menu.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         class: 'mdc-select-menu'
     }

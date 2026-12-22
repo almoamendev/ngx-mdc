@@ -1,4 +1,4 @@
-import { AfterContentInit, AfterViewInit, Component, ContentChildren, ElementRef, Inject, Input, PLATFORM_ID, QueryList, Renderer2, ViewChild, effect } from '@angular/core';
+import { AfterContentInit, AfterViewInit, Component, ContentChildren, ElementRef, Inject, Input, PLATFORM_ID, QueryList, Renderer2, ViewChild, effect, ChangeDetectionStrategy } from '@angular/core';
 import { MdcTabPageComponent } from './mdc-tab-page/mdc-tab-page.component';
 import { MdcTabItemComponent } from './mdc-tab-item/mdc-tab-item.component';
 import { fromEvent, timer } from 'rxjs';
@@ -12,6 +12,7 @@ import { isPlatformBrowser } from '@angular/common';
     selector: 'mdc-tabs',
     templateUrl: './mdc-tabs.component.html',
     styleUrl: './mdc-tabs.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-tabs-container'
     }

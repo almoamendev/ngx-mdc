@@ -1,4 +1,4 @@
-import { AfterContentInit, Component, ContentChild, Input } from '@angular/core';
+import { AfterContentInit, Component, ContentChild, Input, ChangeDetectionStrategy } from '@angular/core';
 import { MdcFabButtonDirective } from './mdc-fab-button.directive';
 
 @Component({
@@ -6,6 +6,7 @@ import { MdcFabButtonDirective } from './mdc-fab-button.directive';
     selector: 'mdc-fab',
     templateUrl: './mdc-fab.component.html',
     styleUrl: './mdc-fab.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-fab'
     }

@@ -1,9 +1,10 @@
-import { Component, ElementRef, AfterViewInit, Input } from '@angular/core';
+import { Component, ElementRef, AfterViewInit, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
     standalone: false,
     selector: 'mdc-list-graphic',
     templateUrl: './mdc-list-graphic.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./mdc-list-graphic.component.scss']
 })
 export class MdcListGraphicComponent implements AfterViewInit {

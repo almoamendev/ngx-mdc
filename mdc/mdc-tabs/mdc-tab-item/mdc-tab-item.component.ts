@@ -1,4 +1,4 @@
-import { Component, ContentChild, ElementRef, EventEmitter } from '@angular/core';
+import { Component, ContentChild, ElementRef, EventEmitter, ChangeDetectionStrategy } from '@angular/core';
 import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
 import { MdcTabPageComponent } from '../mdc-tab-page/mdc-tab-page.component';
 
@@ -8,6 +8,7 @@ import { MdcTabPageComponent } from '../mdc-tab-page/mdc-tab-page.component';
     selector: 'button[mdc-tab-item], a[mdc-tab-item]',
     templateUrl: './mdc-tab-item.component.html',
     styleUrl: './mdc-tab-item.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'tab-item'
     }

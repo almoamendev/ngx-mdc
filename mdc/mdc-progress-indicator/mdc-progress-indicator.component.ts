@@ -5,6 +5,7 @@ import { Component, AfterViewInit, Input, ElementRef, ChangeDetectionStrategy, O
     selector: 'mdc-progress-indicator',
     templateUrl: './mdc-progress-indicator.component.html',
     styleUrls: ['./mdc-progress-indicator.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-progress-track'
     }

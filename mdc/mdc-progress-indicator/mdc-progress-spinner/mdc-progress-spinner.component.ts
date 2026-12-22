@@ -1,10 +1,11 @@
-import { Component, AfterViewInit, Input, ElementRef } from '@angular/core';
+import { Component, AfterViewInit, Input, ElementRef, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
     standalone: false,
     selector: 'mdc-progress-spinner',
     templateUrl: './mdc-progress-spinner.component.html',
     styleUrls: ['./mdc-progress-spinner.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-progress-wrapper'
     }

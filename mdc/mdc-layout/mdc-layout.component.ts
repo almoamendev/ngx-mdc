@@ -1,4 +1,4 @@
-import { AfterContentInit, AfterViewInit, Component, ContentChild, effect, ElementRef, HostListener, Input } from '@angular/core';
+import { AfterContentInit, AfterViewInit, Component, ContentChild, effect, ElementRef, HostListener, Input, ChangeDetectionStrategy } from '@angular/core';
 import { MdcTopAppBarDirective } from './mdc-top-app-bar.directive';
 import { MdcNavDrawerComponent } from './mdc-nav-drawer/mdc-nav-drawer.component';
 import { NavDrawerToggleDirective } from './nav-drawer-toggle.directive';
@@ -13,6 +13,7 @@ import { LayoutStatus } from './layout-status.interface';
     standalone: false,
     selector: 'mdc-layout',
     templateUrl: './mdc-layout.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./mdc-layout.component.scss']
 })
 export class MdcLayoutComponent implements AfterContentInit {

@@ -1,4 +1,4 @@
-import { Component, ElementRef, Output, EventEmitter, AfterContentInit, ComponentRef } from '@angular/core';
+import { Component, ElementRef, Output, EventEmitter, AfterContentInit, ComponentRef, ChangeDetectionStrategy } from '@angular/core';
 import { timer } from 'rxjs';
 
 @Component({
@@ -6,6 +6,7 @@ import { timer } from 'rxjs';
     selector: 'mdc-dialog-container',
     templateUrl: './mdc-dialog-container.component.html',
     styleUrls: ['./mdc-dialog-container.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-dialog-container'
     }

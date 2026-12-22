@@ -1,4 +1,4 @@
-import { Component, ElementRef, AfterViewInit, ViewChild, Input } from '@angular/core';
+import { Component, ElementRef, AfterViewInit, ViewChild, Input, ChangeDetectionStrategy } from '@angular/core';
 import { SnackbarsService } from '../snackbars.service';
 import { Subscription, timer } from 'rxjs';
 import { MdcSnackbarItemComponent } from '../mdc-snackbar-item/mdc-snackbar-item.component';
@@ -10,6 +10,7 @@ import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
     standalone: false,
     selector: 'mdc-snackbars',
     templateUrl: './mdc-snackbars.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./mdc-snackbars.component.scss']
 })
 export class MdcSnackbarsComponent implements AfterViewInit {

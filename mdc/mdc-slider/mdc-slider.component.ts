@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, ElementRef, Input, Renderer2, ViewChild, EventEmitter, ContentChild } from '@angular/core';
+import { AfterViewInit, Component, ElementRef, Input, Renderer2, ViewChild, EventEmitter, ContentChild, ChangeDetectionStrategy } from '@angular/core';
 import { SliderInputDirective } from './slider-input.directive';
 import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy';
 import { FormControlName } from '@angular/forms';
@@ -11,7 +11,8 @@ import { FormControlName } from '@angular/forms';
     styleUrl: './mdc-slider.component.scss',
     host: {
         'class': 'mdc-slider'
-    }
+    },
+    changeDetection: ChangeDetectionStrategy.Eager
 })
 export class MdcSliderComponent implements AfterViewInit {
     @Input() discrete: boolean = false;

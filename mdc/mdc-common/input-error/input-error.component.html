@@ -2,13 +2,13 @@
     <div>{{ 'VALIDATION.REQUIRED' | translate: { input: (label.toString() | capitalize) } }}</div>
 }
 @if (input?.errors?.['minlength']) {
-    <div>{{ 'VALIDATION.MIN_LENGTH' | translate: { input: (label.toString() | capitalize), length: input.errors?.['minlength']?.requiredLength } }}</div>
+    <div>{{ 'VALIDATION.MIN_LENGTH' | translate: { input: (label.toString() | capitalize), length: $safeNavigationMigration(input.errors?.['minlength']?.requiredLength) } }}</div>
 }
 @if (input?.errors?.['min']) {
-    <div>{{ 'VALIDATION.MIN' | translate: { input: (label.toString() | capitalize), min: input?.errors?.['min'].min } }}</div>
+    <div>{{ 'VALIDATION.MIN' | translate: { input: (label.toString() | capitalize), min: $safeNavigationMigration(input?.errors?.['min'].min) } }}</div>
 }
 @if (input?.errors?.['max']) {
-    <div>{{ 'VALIDATION.MAX' | translate: { input: (label.toString() | capitalize), max: input?.errors?.['max'].max } }}</div>
+    <div>{{ 'VALIDATION.MAX' | translate: { input: (label.toString() | capitalize), max: $safeNavigationMigration(input?.errors?.['max'].max) } }}</div>
 }
 @if (input?.errors?.['email']) {
     <div>{{ 'VALIDATION.EMAIL' | translate }}</div>
@@ -35,13 +35,13 @@
     <div>{{ 'VALIDATION.IDENTICAL_PASSWORD' | translate }}</div>
 }
 @if (input.errors?.['fileType']) {
-    <div>{{ 'VALIDATION.FILE_TYPE' | translate: { type: input.errors?.['fileType'].type } }}</div>
+    <div>{{ 'VALIDATION.FILE_TYPE' | translate: { type: $safeNavigationMigration(input.errors?.['fileType'].type) } }}</div>
 }
 @if (input.errors?.['fileExtension']) {
-    <div>{{ 'VALIDATION.FILE_EXTENSION' | translate: { extension: input.errors?.['fileExtension'].extension } }}</div>
+    <div>{{ 'VALIDATION.FILE_EXTENSION' | translate: { extension: $safeNavigationMigration(input.errors?.['fileExtension'].extension) } }}</div>
 }
 @if (input.errors?.['fileSize']) {
-    <div>{{ 'VALIDATION.FILE_SIZE' | translate: { size: input.errors?.['fileSize'].size } }}</div>
+    <div>{{ 'VALIDATION.FILE_SIZE' | translate: { size: $safeNavigationMigration(input.errors?.['fileSize'].size) } }}</div>
 }
 @if (input.errors?.['passwordMismatch']) {
     <div>{{ 'VALIDATION.PASSWORD_MISMATCH' | translate }}</div>

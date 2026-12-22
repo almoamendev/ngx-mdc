@@ -2,7 +2,7 @@
 @if (message?.closeButton?.length) {
     <div mdc-button-group>
         <button mdc-button [ngClass]="actionColor" (click)="hideMessage.emit(true)">
-            {{message?.closeButton | translate}}
+            {{$safeNavigationMigration(message?.closeButton) | translate}}
         </button>
     </div>
 }

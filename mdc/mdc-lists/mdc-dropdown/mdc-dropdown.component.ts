@@ -1,10 +1,11 @@
-import { Component, ElementRef, Input, OnInit } from '@angular/core';
+import { Component, ElementRef, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
     standalone: false,
     selector: 'mdc-dropdown',
     templateUrl: './mdc-dropdown.component.html',
     styleUrl: './mdc-dropdown.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     host: {
         'class': 'mdc-list-group'
     }

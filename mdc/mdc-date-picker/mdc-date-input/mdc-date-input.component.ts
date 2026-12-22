@@ -1,4 +1,4 @@
-import { AfterContentInit, Component, ContentChild, ElementRef, EventEmitter, HostListener, Inject, Input, OnInit, Output, PLATFORM_ID, ViewChild } from '@angular/core';
+import { AfterContentInit, Component, ContentChild, ElementRef, EventEmitter, HostListener, Inject, Input, OnInit, Output, PLATFORM_ID, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MdcTextInputComponent } from '../../mdc-text-input/mdc-text-input.component';
 import { DatePipe, isPlatformBrowser } from '@angular/common';
 import { MdcDateInputConfig } from '../mdc-date-input.interface';
@@ -11,6 +11,7 @@ import { MdcDateInputConfig } from '../mdc-date-input.interface';
     providers: [
         DatePipe,
     ],
+    changeDetection: ChangeDetectionStrategy.Eager
 })
 export class MdcDateInputComponent implements OnInit, AfterContentInit {
     @ContentChild(MdcTextInputComponent) input?: MdcTextInputComponent;
